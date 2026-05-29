@@ -1,0 +1,11 @@
+namespace: dev
+
+resources:
+  - ../../base
+  - namespace.yaml
+
+patches:
+  - path: replicas-patch.yaml
+  - path: image-patch.yaml
+  - path: configmap-patch.yaml
+  - path: ingress-patch.yaml
